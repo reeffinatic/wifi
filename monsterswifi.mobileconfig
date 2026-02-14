@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>AutoJoin</key>
+            <true/>
+            <key>EncryptionType</key>
+            <string>WEP</string>
+            <key>Password</key>
+            <string>DisneyStay403</string>
+            <key>SSID_STR</key>
+            <string>Monsters-403</string>
+            <key>PayloadDescription</key>
+            <string>Configures WiFi settings</string>
+            <key>PayloadDisplayName</key>
+            <string>Monsters WiFi</string>
+            <key>PayloadIdentifier</key>
+            <string>com.monsters.wifi</string>
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadUUID</key>
+            <string>11111111-2222-3333-4444-555555555555</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+
+    <key>PayloadDisplayName</key>
+    <string>Monsters WiFi</string>
+    <key>PayloadIdentifier</key>
+    <string>com.monsters.profile</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>AAAAAAAA-BBBB-CCCC-DDDD-EEEEEEEEEEEE</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+</dict>
+</plist>
